@@ -352,9 +352,10 @@
           "at": "2026-10-05T13:10:40+00:00"
         }
       ],
-      "outcome": null,
-      "actual": null,
-      "note": null
+      "outcome": "miss",
+      "actual": "54.9 (previous 55.4; consensus 55.1)",
+      "note": "ISM reported the September Services PMI at 54.9 on 5 October, 0.2pt below consensus and down 0.5pt on the month. Business activity fell 5.2pts to 56.5 and new orders eased to 59.8; employment improved to 50.1 and prices paid rose to 74.0. The 'above consensus' lean was on the wrong side, though it was held at low confidence.",
+      "resolved_at": "2026-12-07T18:00:21+00:00"
     },
     {
       "event_id": "JPY|BOJ Gov Ueda Speaks|2026-10-06T02:35",
@@ -372,9 +373,10 @@
           "at": "2026-10-05T13:10:40+00:00"
         }
       ],
-      "outcome": null,
-      "actual": null,
-      "note": null
+      "outcome": "unclear",
+      "actual": "Ueda told the National Securities Convention in Tokyo the BoJ intends to keep raising the policy rate in response to economic, price and financial developments, and described the economy as recovering moderately with some weaknesses; he made no commitment on the 30 October meeting.",
+      "note": "This is essentially the benchmark itself \u2014 a reiteration of gradual, data-dependent hikes. Bloomberg's read was that he did little to challenge bets against a back-to-back October move, i.e. if anything marginally on the dovish side of the hawkish lean rather than above it. Scored in line.",
+      "resolved_at": "2026-12-07T18:00:21+00:00"
     },
     {
       "event_id": "USD|FOMC Meeting Minutes|2026-10-07T14:00",
@@ -392,9 +394,10 @@
           "at": "2026-10-05T13:10:40+00:00"
         }
       ],
-      "outcome": null,
-      "actual": null,
-      "note": null
+      "outcome": "unclear",
+      "actual": "Minutes of the 15-16 September meeting showed all 12 voters backed the 25bp hike to 3.75-4.00% and all 19 participants supported the move; the market reaction was small, with DXY up ~0.4% to ~102.3 on the day.",
+      "note": "The lean was explicitly 'no clear lean', so this resolves unclear by rule. The content landed close to the stated benchmark: unanimous hike, broad inflation concern, no urgency language about back-to-back moves.",
+      "resolved_at": "2026-12-07T18:00:21+00:00"
     },
     {
       "event_id": "USD|Unemployment Claims|2026-10-08T08:30",
@@ -412,9 +415,10 @@
           "at": "2026-10-05T13:10:40+00:00"
         }
       ],
-      "outcome": null,
-      "actual": null,
-      "note": null
+      "outcome": "hit",
+      "actual": "197K for the week ended 3 October (consensus 200K; prior revised to 199K)",
+      "note": "Initial claims fell 2,000 to 197,000, the lowest since July and a fourth straight week below 200K, 3K below the Reuters consensus. Continuing claims were slightly higher than expected at 1.716m, but the headline the call was made on landed below consensus as leaned.",
+      "resolved_at": "2026-12-07T18:00:21+00:00"
     },
     {
       "event_id": "USD|Prelim UoM Consumer Sentiment|2026-10-09T10:00",
@@ -432,9 +436,10 @@
           "at": "2026-10-05T13:10:40+00:00"
         }
       ],
-      "outcome": null,
-      "actual": null,
-      "note": null
+      "outcome": "unclear",
+      "actual": "46.3 preliminary October (consensus 47.6)",
+      "note": "The index fell 1.8pts to a five-month low at 46.3, well below consensus, with current conditions down 12.2% to 44.7. Because the lean was 'no clear lean', this scores unclear \u2014 but it is worth recording that the miss was large and the no-lean call cost information.",
+      "resolved_at": "2026-12-07T18:00:21+00:00"
     },
     {
       "event_id": "USD|Prelim UoM Inflation Expectations|2026-10-09T10:00",
@@ -452,16 +457,137 @@
           "at": "2026-10-05T13:10:40+00:00"
         }
       ],
+      "outcome": "miss",
+      "actual": "4.7% year-ahead, preliminary October (up from 4.6% in September); 5-year expectations 3.5% from 3.4%",
+      "note": "Year-ahead expectations rose for a second month to the highest since May rather than easing, so the 'below consensus' lean against an unchanged 4.6% benchmark was on the wrong side. Held at low confidence.",
+      "resolved_at": "2026-12-07T18:00:21+00:00"
+    },
+    {
+      "event_id": "USD|Federal Funds Rate|2026-12-09T14:00",
+      "event": "FOMC federal funds target rate decision, 9 December 2026 (14:00 ET / 19:00 GMT)",
+      "currency": "USD",
+      "when_utc": "2026-12-09T19:00+00:00",
+      "consensus": "4.25% (top of a 4.00-4.25% range, +25bp from 3.75-4.00%)",
+      "lean": "in line",
+      "confidence": "high",
+      "called_at": "2026-12-07T18:00:21+00:00",
+      "revisions": [
+        {
+          "lean": "in line",
+          "confidence": "high",
+          "at": "2026-12-07T18:00:21+00:00"
+        }
+      ],
+      "outcome": null,
+      "actual": null,
+      "note": null
+    },
+    {
+      "event_id": "USD|FOMC Economic Projections|2026-12-09T14:00",
+      "event": "FOMC Summary of Economic Projections and dot plot, December 2026",
+      "currency": "USD",
+      "when_utc": "2026-12-09T19:00+00:00",
+      "consensus": "No published numeric consensus. Benchmark: end-2026 median confirmed at 4.125% and the end-2027 median nudged up one step from September's 4.125% to ~4.375%, with 2026 core PCE kept near 3.5-3.7%. Read 'above consensus' as a 2027 median at or above 4.625% (two or more further hikes), 'below consensus' as the 2027 median left unchanged at 4.125%.",
+      "lean": "in line",
+      "confidence": "medium",
+      "called_at": "2026-12-07T18:00:21+00:00",
+      "revisions": [
+        {
+          "lean": "in line",
+          "confidence": "medium",
+          "at": "2026-12-07T18:00:21+00:00"
+        }
+      ],
+      "outcome": null,
+      "actual": null,
+      "note": null
+    },
+    {
+      "event_id": "USD|FOMC Statement|2026-12-09T14:00",
+      "event": "FOMC policy statement, December 2026",
+      "currency": "USD",
+      "when_utc": "2026-12-09T19:00+00:00",
+      "consensus": "No numeric consensus. Benchmark: a 25bp hike announced with inflation still described as elevated, no explicit forward guidance on January, and a labour-market description acknowledging slower payroll growth. 'Above consensus' = hawkish relative to that (explicit tilt toward further firming, or a dissent in favour of 50bp); 'below consensus' = a softer labour-market characterisation or a dovish dissent.",
+      "lean": "no clear lean",
+      "confidence": "low",
+      "called_at": "2026-12-07T18:00:21+00:00",
+      "revisions": [
+        {
+          "lean": "no clear lean",
+          "confidence": "low",
+          "at": "2026-12-07T18:00:21+00:00"
+        }
+      ],
+      "outcome": null,
+      "actual": null,
+      "note": null
+    },
+    {
+      "event_id": "USD|FOMC Press Conference|2026-12-09T14:30",
+      "event": "Chair Kevin Warsh press conference, 9 December 2026 (14:30 ET / 19:30 GMT)",
+      "currency": "USD",
+      "when_utc": "2026-12-09T19:30+00:00",
+      "consensus": "No numeric consensus. Benchmark: Warsh reiterates that inflation above target for close to six years is unacceptable and that the Fed will deliver price stability, while declining to pre-commit on January. 'Above consensus' = explicitly validating a January hike or hinting the path is not finished; 'below consensus' = flagging that policy is near sufficiently restrictive or emphasising labour-market deterioration.",
+      "lean": "no clear lean",
+      "confidence": "low",
+      "called_at": "2026-12-07T18:00:21+00:00",
+      "revisions": [
+        {
+          "lean": "no clear lean",
+          "confidence": "low",
+          "at": "2026-12-07T18:00:21+00:00"
+        }
+      ],
+      "outcome": null,
+      "actual": null,
+      "note": null
+    },
+    {
+      "event_id": "USD|Core CPI m/m|2026-12-10T08:30",
+      "event": "US core CPI m/m, November 2026 (BLS, 08:30 ET / 13:30 GMT, 10 Dec)",
+      "currency": "USD",
+      "when_utc": "2026-12-10T13:30+00:00",
+      "consensus": "0.2% (previous 0.3%)",
+      "lean": "above consensus",
+      "confidence": "medium",
+      "called_at": "2026-12-07T18:00:21+00:00",
+      "revisions": [
+        {
+          "lean": "above consensus",
+          "confidence": "medium",
+          "at": "2026-12-07T18:00:21+00:00"
+        }
+      ],
+      "outcome": null,
+      "actual": null,
+      "note": null
+    },
+    {
+      "event_id": "USD|Core CPI y/y|2026-12-10T08:30",
+      "event": "US core CPI y/y, November 2026 (BLS, 08:30 ET / 13:30 GMT, 10 Dec)",
+      "currency": "USD",
+      "when_utc": "2026-12-10T13:30+00:00",
+      "consensus": "2.9% (previous 2.6% \u2014 September's reading; BLS published no 12-month rate for October because October 2025 prices were never collected)",
+      "lean": "above consensus",
+      "confidence": "low",
+      "called_at": "2026-12-07T18:00:21+00:00",
+      "revisions": [
+        {
+          "lean": "above consensus",
+          "confidence": "low",
+          "at": "2026-12-07T18:00:21+00:00"
+        }
+      ],
       "outcome": null,
       "actual": null,
       "note": null
     }
   ],
   "record": {
-    "scored": 10,
-    "hits": 7,
-    "misses": 3,
-    "unclear": 8,
+    "scored": 13,
+    "hits": 8,
+    "misses": 5,
+    "unclear": 11,
     "pending": 6
   }
 }

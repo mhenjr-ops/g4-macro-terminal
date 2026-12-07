@@ -1,684 +1,838 @@
 {
-  "generated_at": "2026-10-05T13:10:40+00:00",
-  "data_as_of": "2026-10-02",
+  "generated_at": "2026-12-07T18:00:21+00:00",
+  "data_as_of": "2026-12-07",
   "facts": {
     "dxy": {
       "code": "USD",
       "label": "DXY (reconstructed)",
       "dp": 2,
-      "last": 102.08,
-      "chg_1d_pct": 0.348,
-      "chg_5d_pct": 1.087,
-      "chg_20d_pct": 3.043,
-      "rsi_14": 74.6,
-      "sma_200": 99.29,
-      "dist_from_200sma_pct": 2.81,
+      "last": 104.68,
+      "chg_1d_pct": -0.498,
+      "chg_5d_pct": 0.295,
+      "chg_20d_pct": 2.776,
+      "rsi_14": 65.5,
+      "sma_200": 100.41,
+      "dist_from_200sma_pct": 4.25,
       "sma_location": "above",
-      "realised_vol_20d_pct": 4.2,
-      "daily_range_1sd_pct": 0.27,
+      "realised_vol_20d_pct": 4.8,
+      "daily_range_1sd_pct": 0.3,
       "range_20d": [
-        98.61,
-        102.08
+        101.78,
+        105.2
       ]
     },
     "eur": {
       "code": "EUR",
       "label": "EUR/USD",
       "dp": 4,
-      "last": 1.1225,
-      "chg_1d_pct": -0.647,
-      "chg_5d_pct": -1.561,
-      "chg_20d_pct": -3.416,
-      "rsi_14": 20.9,
-      "sma_200": 1.1612,
-      "dist_from_200sma_pct": -3.33,
+      "last": 1.0865,
+      "chg_1d_pct": 0.592,
+      "chg_5d_pct": -0.266,
+      "chg_20d_pct": -2.93,
+      "rsi_14": 35.3,
+      "sma_200": 1.1456,
+      "dist_from_200sma_pct": -5.16,
       "sma_location": "below",
-      "realised_vol_20d_pct": 4.3,
-      "daily_range_1sd_pct": 0.27,
+      "realised_vol_20d_pct": 5.4,
+      "daily_range_1sd_pct": 0.34,
       "range_20d": [
-        1.1225,
-        1.1652
+        1.0801,
+        1.1214
       ]
     },
     "gbp": {
       "code": "GBP",
       "label": "GBP/USD",
       "dp": 4,
-      "last": 1.3201,
-      "chg_1d_pct": -0.248,
-      "chg_5d_pct": -0.389,
-      "chg_20d_pct": -2.433,
-      "rsi_14": 30.7,
-      "sma_200": 1.3447,
-      "dist_from_200sma_pct": -1.83,
+      "last": 1.2985,
+      "chg_1d_pct": 0.283,
+      "chg_5d_pct": -0.48,
+      "chg_20d_pct": -3.209,
+      "rsi_14": 32.3,
+      "sma_200": 1.3378,
+      "dist_from_200sma_pct": -2.93,
       "sma_location": "below",
-      "realised_vol_20d_pct": 4.5,
-      "daily_range_1sd_pct": 0.28,
+      "realised_vol_20d_pct": 4.6,
+      "daily_range_1sd_pct": 0.29,
       "range_20d": [
-        1.3201,
-        1.3565
+        1.2949,
+        1.3423
       ]
     },
     "jpy": {
       "code": "JPY",
       "label": "USD/JPY",
       "dp": 2,
-      "last": 157.67,
-      "chg_1d_pct": -0.196,
-      "chg_5d_pct": 0.051,
-      "chg_20d_pct": 0.909,
-      "rsi_14": 52.1,
-      "sma_200": 158.46,
-      "dist_from_200sma_pct": -0.5,
-      "sma_location": "testing",
-      "realised_vol_20d_pct": 9.0,
-      "daily_range_1sd_pct": 0.57,
+      "last": 160.43,
+      "chg_1d_pct": -0.385,
+      "chg_5d_pct": 0.495,
+      "chg_20d_pct": 1.57,
+      "rsi_14": 57.9,
+      "sma_200": 159.07,
+      "dist_from_200sma_pct": 0.85,
+      "sma_location": "above",
+      "realised_vol_20d_pct": 6.4,
+      "daily_range_1sd_pct": 0.41,
       "range_20d": [
-        153.27,
-        158.85
+        158.18,
+        161.36
       ]
     }
   },
   "calendar": [
     {
-      "id": "USD|ISM Services PMI|2026-10-05T10:00",
-      "title": "ISM Services PMI",
-      "currency": "USD",
-      "when_utc": "2026-10-05T14:00+00:00",
-      "hours_until": 0.9,
+      "id": "AUD|Cash Rate|2026-12-07T22:30",
+      "title": "Cash Rate",
+      "currency": "AUD",
+      "when_utc": "2026-12-08T03:30+00:00",
+      "hours_until": 9.6,
+      "impact": "High",
+      "consensus": "4.85%",
+      "previous": "4.85%",
+      "is_g4": false
+    },
+    {
+      "id": "AUD|RBA Rate Statement|2026-12-07T22:30",
+      "title": "RBA Rate Statement",
+      "currency": "AUD",
+      "when_utc": "2026-12-08T03:30+00:00",
+      "hours_until": 9.6,
+      "impact": "High",
+      "consensus": null,
+      "previous": null,
+      "is_g4": false
+    },
+    {
+      "id": "AUD|RBA Press Conference|2026-12-07T23:30",
+      "title": "RBA Press Conference",
+      "currency": "AUD",
+      "when_utc": "2026-12-08T04:30+00:00",
+      "hours_until": 10.6,
+      "impact": "High",
+      "consensus": null,
+      "previous": null,
+      "is_g4": false
+    },
+    {
+      "id": "NZD|Official Cash Rate|2026-12-08T20:00",
+      "title": "Official Cash Rate",
+      "currency": "NZD",
+      "when_utc": "2026-12-09T01:00+00:00",
+      "hours_until": 31.1,
+      "impact": "High",
+      "consensus": "3.00%",
+      "previous": "2.75%",
+      "is_g4": false
+    },
+    {
+      "id": "NZD|RBNZ Monetary Policy Statement|2026-12-08T20:00",
+      "title": "RBNZ Monetary Policy Statement",
+      "currency": "NZD",
+      "when_utc": "2026-12-09T01:00+00:00",
+      "hours_until": 31.1,
+      "impact": "High",
+      "consensus": null,
+      "previous": null,
+      "is_g4": false
+    },
+    {
+      "id": "NZD|RBNZ Rate Statement|2026-12-08T20:00",
+      "title": "RBNZ Rate Statement",
+      "currency": "NZD",
+      "when_utc": "2026-12-09T01:00+00:00",
+      "hours_until": 31.1,
+      "impact": "High",
+      "consensus": null,
+      "previous": null,
+      "is_g4": false
+    },
+    {
+      "id": "NZD|RBNZ Press Conference|2026-12-08T21:00",
+      "title": "RBNZ Press Conference",
+      "currency": "NZD",
+      "when_utc": "2026-12-09T02:00+00:00",
+      "hours_until": 32.1,
+      "impact": "High",
+      "consensus": null,
+      "previous": null,
+      "is_g4": false
+    },
+    {
+      "id": "EUR|ECB President Lagarde Speaks|2026-12-09T04:10",
+      "title": "ECB President Lagarde Speaks",
+      "currency": "EUR",
+      "when_utc": "2026-12-09T09:10+00:00",
+      "hours_until": 39.2,
       "impact": "Medium",
-      "consensus": "55.1",
-      "previous": "55.4",
+      "consensus": null,
+      "previous": null,
       "is_g4": true
     },
     {
-      "id": "JPY|BOJ Gov Ueda Speaks|2026-10-06T02:35",
-      "title": "BOJ Gov Ueda Speaks",
-      "currency": "JPY",
-      "when_utc": "2026-10-06T06:35+00:00",
-      "hours_until": 17.5,
+      "id": "CAD|BOC Rate Statement|2026-12-09T09:45",
+      "title": "BOC Rate Statement",
+      "currency": "CAD",
+      "when_utc": "2026-12-09T14:45+00:00",
+      "hours_until": 44.8,
+      "impact": "High",
+      "consensus": null,
+      "previous": null,
+      "is_g4": false
+    },
+    {
+      "id": "CAD|Overnight Rate|2026-12-09T09:45",
+      "title": "Overnight Rate",
+      "currency": "CAD",
+      "when_utc": "2026-12-09T14:45+00:00",
+      "hours_until": 44.8,
+      "impact": "High",
+      "consensus": "2.75%",
+      "previous": "2.50%",
+      "is_g4": false
+    },
+    {
+      "id": "CAD|BOC Press Conference|2026-12-09T10:30",
+      "title": "BOC Press Conference",
+      "currency": "CAD",
+      "when_utc": "2026-12-09T15:30+00:00",
+      "hours_until": 45.6,
+      "impact": "High",
+      "consensus": null,
+      "previous": null,
+      "is_g4": false
+    },
+    {
+      "id": "USD|Federal Funds Rate|2026-12-09T14:00",
+      "title": "Federal Funds Rate",
+      "currency": "USD",
+      "when_utc": "2026-12-09T19:00+00:00",
+      "hours_until": 49.1,
+      "impact": "High",
+      "consensus": "4.25%",
+      "previous": "4.00%",
+      "is_g4": true
+    },
+    {
+      "id": "USD|FOMC Economic Projections|2026-12-09T14:00",
+      "title": "FOMC Economic Projections",
+      "currency": "USD",
+      "when_utc": "2026-12-09T19:00+00:00",
+      "hours_until": 49.1,
       "impact": "High",
       "consensus": null,
       "previous": null,
       "is_g4": true
     },
     {
-      "id": "CAD|Ivey PMI|2026-10-06T10:00",
-      "title": "Ivey PMI",
-      "currency": "CAD",
-      "when_utc": "2026-10-06T14:00+00:00",
-      "hours_until": 24.9,
-      "impact": "Medium",
-      "consensus": "65.2",
-      "previous": "64.3",
-      "is_g4": false
-    },
-    {
-      "id": "USD|FOMC Meeting Minutes|2026-10-07T14:00",
-      "title": "FOMC Meeting Minutes",
+      "id": "USD|FOMC Statement|2026-12-09T14:00",
+      "title": "FOMC Statement",
       "currency": "USD",
-      "when_utc": "2026-10-07T18:00+00:00",
-      "hours_until": 52.9,
+      "when_utc": "2026-12-09T19:00+00:00",
+      "hours_until": 49.1,
       "impact": "High",
       "consensus": null,
       "previous": null,
       "is_g4": true
     },
     {
-      "id": "USD|Unemployment Claims|2026-10-08T08:30",
-      "title": "Unemployment Claims",
+      "id": "USD|FOMC Press Conference|2026-12-09T14:30",
+      "title": "FOMC Press Conference",
       "currency": "USD",
-      "when_utc": "2026-10-08T12:30+00:00",
-      "hours_until": 71.4,
-      "impact": "Medium",
-      "consensus": "200K",
-      "previous": "197K",
+      "when_utc": "2026-12-09T19:30+00:00",
+      "hours_until": 49.6,
+      "impact": "High",
+      "consensus": null,
+      "previous": null,
       "is_g4": true
     },
     {
-      "id": "CAD|Employment Change|2026-10-09T08:30",
-      "title": "Employment Change",
-      "currency": "CAD",
-      "when_utc": "2026-10-09T12:30+00:00",
-      "hours_until": 95.4,
+      "id": "CHF|SNB Monetary Policy Assessment|2026-12-10T03:30",
+      "title": "SNB Monetary Policy Assessment",
+      "currency": "CHF",
+      "when_utc": "2026-12-10T08:30+00:00",
+      "hours_until": 62.6,
       "impact": "High",
-      "consensus": "9.0K",
-      "previous": "-41.7K",
+      "consensus": null,
+      "previous": null,
       "is_g4": false
     },
     {
-      "id": "CAD|Unemployment Rate|2026-10-09T08:30",
-      "title": "Unemployment Rate",
-      "currency": "CAD",
-      "when_utc": "2026-10-09T12:30+00:00",
-      "hours_until": 95.4,
+      "id": "CHF|SNB Policy Rate|2026-12-10T03:30",
+      "title": "SNB Policy Rate",
+      "currency": "CHF",
+      "when_utc": "2026-12-10T08:30+00:00",
+      "hours_until": 62.6,
       "impact": "High",
-      "consensus": "6.5%",
-      "previous": "6.4%",
+      "consensus": "0.00%",
+      "previous": "0.00%",
       "is_g4": false
     },
     {
-      "id": "USD|Prelim UoM Consumer Sentiment|2026-10-09T10:00",
-      "title": "Prelim UoM Consumer Sentiment",
+      "id": "CHF|SNB Press Conference|2026-12-10T04:00",
+      "title": "SNB Press Conference",
+      "currency": "CHF",
+      "when_utc": "2026-12-10T09:00+00:00",
+      "hours_until": 63.1,
+      "impact": "High",
+      "consensus": null,
+      "previous": null,
+      "is_g4": false
+    },
+    {
+      "id": "USD|Core CPI m/m|2026-12-10T08:30",
+      "title": "Core CPI m/m",
       "currency": "USD",
-      "when_utc": "2026-10-09T14:00+00:00",
-      "hours_until": 96.9,
-      "impact": "Medium",
-      "consensus": "47.6",
-      "previous": "47.8",
+      "when_utc": "2026-12-10T13:30+00:00",
+      "hours_until": 67.6,
+      "impact": "High",
+      "consensus": "0.2%",
+      "previous": "0.3%",
       "is_g4": true
     },
     {
-      "id": "USD|Prelim UoM Inflation Expectations|2026-10-09T10:00",
-      "title": "Prelim UoM Inflation Expectations",
+      "id": "USD|Core CPI y/y|2026-12-10T08:30",
+      "title": "Core CPI y/y",
       "currency": "USD",
-      "when_utc": "2026-10-09T14:00+00:00",
-      "hours_until": 96.9,
+      "when_utc": "2026-12-10T13:30+00:00",
+      "hours_until": 67.6,
+      "impact": "High",
+      "consensus": "2.9%",
+      "previous": "2.6%",
+      "is_g4": true
+    },
+    {
+      "id": "USD|CPI m/m|2026-12-10T08:30",
+      "title": "CPI m/m",
+      "currency": "USD",
+      "when_utc": "2026-12-10T13:30+00:00",
+      "hours_until": 67.6,
+      "impact": "High",
+      "consensus": "-0.1%",
+      "previous": "0.4%",
+      "is_g4": true
+    },
+    {
+      "id": "USD|CPI y/y|2026-12-10T08:30",
+      "title": "CPI y/y",
+      "currency": "USD",
+      "when_utc": "2026-12-10T13:30+00:00",
+      "hours_until": 67.6,
+      "impact": "High",
+      "consensus": "3.7%",
+      "previous": "3.7%",
+      "is_g4": true
+    },
+    {
+      "id": "GBP|GDP m/m|2026-12-11T02:00",
+      "title": "GDP m/m",
+      "currency": "GBP",
+      "when_utc": "2026-12-11T07:00+00:00",
+      "hours_until": 85.1,
+      "impact": "High",
+      "consensus": "0.1%",
+      "previous": "0.2%",
+      "is_g4": true
+    },
+    {
+      "id": "USD|FOMC Member Waller Speaks|2026-12-11T14:00",
+      "title": "FOMC Member Waller Speaks",
+      "currency": "USD",
+      "when_utc": "2026-12-11T19:00+00:00",
+      "hours_until": 97.1,
       "impact": "Medium",
       "consensus": null,
-      "previous": "4.6%",
+      "previous": null,
       "is_g4": true
     }
   ],
   "calendar_error": null,
   "forecast": {
-    "session_note": "Pre-event note for the week of 5-9 Oct 2026. Backdrop: the Fed is in a hiking cycle under Chair Warsh (25bp to 3.75-4.00% on 16 Sep, 12-0, median dot showing one more 2026 hike), but October hike pricing collapsed last week (Kalshi ~17% hike / 84% hold for 28 Oct; CME-based trackers ~77-82% hold) after Williams and Jefferson signalled no urgency, core PCE for August came in at 0.2% m/m and 3.0% y/y (below consensus) and September payrolls printed +29K with unemployment at 4.2%. December is now the market's hike vehicle (~70% odds of a 2026 hike). Despite that dovish repricing the dollar is at 2026 highs (DXY 102.08, RSI 74.6, highest since April 2025) on oil-driven euro weakness, with EUR/USD at 1.1225 (RSI 20.9, bottom of the 20d range) and GBP/USD at 1.3201. BoJ has hiked to 1.25% (18 Sep, 7-2); the 1 Oct Summary of Opinions disappointed October-hike hopes and pushed USD/JPY to 158.44, but a 5 Oct Japan Times sources story says the BoJ may conclude underlying inflation has reached ~2%. The week's biggest two-sided risks are Ueda tomorrow (yen-positive surprise least priced) and the UoM inflation expectations print (the de-anchoring metric Warsh is watching). Scoreboard from the last cycle is mixed: 2 hits, 2 misses, 3 unclear.",
+    "session_note": "Pre-event note for the 8-9 Dec FOMC (decision, SEP, statement, presser) and the 10 Dec November CPI. The decision itself is a non-event: 93/93 in the Reuters 30 Nov-2 Dec poll and ~94-95% of CME-implied pricing sit on +25bp to 4.00-4.25%. The tradeable content is (i) the 2027 dot versus an OIS curve that already discounts roughly three more hikes by mid-2027, and (ii) whether core CPI prints a fourth straight 0.3% m/m. Dollar is the crowded side: DXY 104.68 is a 21-month high with RSI14 65.5, EUR/USD 1.0865 (RSI 35.3, 20d low 1.0801), GBP/USD 1.2985 just above its 20d low, USD/JPY 160.43 in the zone Japanese officials have flagged for intervention risk ahead of the 17-18 Dec BoJ. Because so much tightening is already in the price, the asymmetry across this cluster is mostly dollar-negative on anything that fails to validate the hawkish path, with the exception of a 0.3% core CPI, which is not fully discounted. Note a data-quality caveat that runs through both CPI lines: BLS never collected October 2025 prices, so there is no published October 2026 12-month rate and the November 2026 y/y is measured against a shutdown-distorted November 2025 base.",
     "forecasts": [
       {
-        "event_id": "USD|ISM Services PMI|2026-10-05T10:00",
-        "event": "US ISM Services PMI, September 2026 (ISM, 10:00 ET / 14:00 GMT, 5 Oct)",
+        "event_id": "USD|Federal Funds Rate|2026-12-09T14:00",
+        "event": "FOMC federal funds target rate decision, 9 December 2026 (14:00 ET / 19:00 GMT)",
         "currency": "USD",
-        "consensus": "55.1 (previous 55.4)",
+        "consensus": "4.25% (top of a 4.00-4.25% range, +25bp from 3.75-4.00%)",
         "evidence": [
           {
-            "fact": "S&P Global flash US services PMI jumped to 58.7 in September from 56.8 in August, with the composite at 58.4, the fastest output growth in over five years and payroll growth the strongest since 2022 (S&P Global, 23 Sep).",
-            "points": "above consensus",
-            "weight": "medium"
-          },
-          {
-            "fact": "ISM Manufacturing PMI for the same month printed 54.5, only 0.1pt below August and essentially flat, i.e. no September deceleration in the ISM family (ISM, 1 Oct) \u2014 but it still missed its 54.8 consensus despite the parallel S&P flash manufacturing surge to 57.0, a direct warning against extrapolating the S&P flash into ISM.",
+            "fact": "Reuters poll of 30 Nov-2 Dec: 93 of 93 economists expect +25bp to 4.00-4.25% (reported via Kitco/Admiral Markets).",
             "points": "neutral",
             "weight": "high"
           },
           {
-            "fact": "August ISM Services beat by over a point (55.4 vs 54.1-54.3 consensus) with business activity 61.7 and new orders 60.9, both above 60 \u2014 strong momentum into September (ISM/TD Economics).",
-            "points": "above consensus",
-            "weight": "medium"
+            "fact": "CME FedWatch on 4-7 Dec: ~94-95% on 25bp, only ~5-6% on 50bp; OIS at 25.2bp priced for the meeting (rateprobability.com, 6 Dec).",
+            "points": "neutral",
+            "weight": "high"
           },
           {
-            "fact": "ISM Services employment index has contracted for two straight months (47.8 in August) and September non-farm payrolls were just +29K with services hiring soft, a persistent drag on the headline composite.",
+            "fact": "November payrolls -6,000 with September/October revised down a combined 78,000 (BLS, 4 Dec) cut the tail on a 50bp move from ~8.5% to ~5-6%.",
             "points": "below consensus",
             "weight": "medium"
           },
           {
-            "fact": "Consensus at 55.1 embeds a mild deceleration from 55.4 that little September survey evidence corroborates.",
+            "fact": "Unemployment rate fell to 4.0% from 4.1% and claims remain near multi-decade lows (197-200K area), so the weak payroll print has not changed the hike call.",
+            "points": "neutral",
+            "weight": "medium"
+          },
+          {
+            "fact": "Governor Waller has publicly argued for 50bp or 25bp plus an explicit January signal; ABN AMRO judges him an outlier on size, leaving 25bp the median outcome.",
             "points": "above consensus",
             "weight": "low"
           }
         ],
-        "lean": "above consensus",
-        "lean_rationale": "Business-survey evidence for September is uniformly firm (S&P composite at a five-year high, ISM manufacturing flat rather than slowing), so the small deceleration embedded in 55.1 looks more likely to be undershot than overshot. The offset is real: the ISM services employment sub-index is still below 50 and the manufacturing analogue missed its consensus, which is why conviction is limited.",
-        "confidence": "low",
-        "confidence_reason": "The strongest single read-across (same-month ISM manufacturing) contradicted the S&P flash signal, and the employment component is a live drag; the evidence tilts but does not separate cleanly.",
-        "whats_priced": "The dollar is at 2026 highs with only ~17-20% priced for an October hike and roughly 70% for a hike by December, so the market is already assuming the US growth side stays firm while the Fed waits. After Friday's +29K payrolls, a solid services print is treated as the thing that keeps December alive rather than as news about October. The prices-paid sub-index (72.6 in August, fifth 70+ reading in six months) is the line most likely to be traded.",
-        "asymmetry": "Skewed toward a downside surprise mattering more. A beat largely confirms what the S&P flash already advertised and runs into stretched positioning (DXY RSI 74.6, EUR/USD RSI 20.9 at the 20d low of 1.1225), so follow-through could be limited. A sub-54 print with employment deeper in contraction would stack on the payrolls miss and is the less-priced tail.",
+        "lean": "in line",
+        "lean_rationale": "Direction and size are about as settled as this release ever gets: a unanimous economist poll, full OIS pricing and a post-payroll narrowing of the 50bp tail. The residual uncertainty is a roughly one-in-twenty hawkish tail at 50bp; a hold is a negligible probability.",
+        "confidence": "high",
+        "confidence_reason": "Two independent, dated, high-weight sources (Reuters poll, CME/OIS pricing) agree, and no FOMC speaker since October has argued against tightening.",
+        "whats_priced": "A full 25bp is in the price and then some: markets discount roughly 79bp of net hikes over twelve months (~3 further steps by mid-2027), with Kalshi at ~65% and Public.com at ~64% for a follow-up hike on 27 January. The December decision therefore carries almost no information for the dollar on its own.",
+        "asymmetry": "Strongly lopsided. 25bp should be close to a non-event for FX. The unpriced outcome is 50bp (~5%), which would likely be worth a multi-sigma dollar move given EUR/USD's 1SD day is only 0.34% \u2014 the October CPI beat of 0.1pp alone moved DXY +0.6-0.7%. A hold, essentially unpriced, would be the larger shock in the other direction but is very unlikely.",
         "reactions": [
           {
-            "if_outcome": "Headline above ~56 with prices paid holding above 70",
-            "then_currency": "would likely support the dollar by firming December hike pricing, with EUR/USD pressured against the 1.1225 range low",
-            "likelihood": "possible"
-          },
-          {
-            "if_outcome": "Headline in the 54.5-55.5 area, prices paid little changed",
-            "then_currency": "likely a muted reaction inside the ~0.27% 1SD daily range for EUR/USD, with attention shifting to Wednesday's minutes",
+            "if_outcome": "+25bp to 4.00-4.25%, as expected, with the reaction left to the SEP and presser",
+            "then_currency": "Muted dollar reaction on the headline alone; EUR/USD likely holds the 1.0801-1.1214 20-day range",
             "likelihood": "more likely"
           },
           {
-            "if_outcome": "Headline below 54 with employment weaker than 47.8",
-            "then_currency": "would likely weigh on the dollar given freshly sensitised labour-market concerns, with EUR/USD scope to unwind back toward the mid-1.13s and USD/JPY to retreat from the 158.46 200-day",
+            "if_outcome": "+50bp to 4.25-4.50%",
+            "then_currency": "Would likely support the dollar sharply, with EUR/USD pressured toward the 1.0801 20-day low and USD/JPY toward the 161.36 range high, where intervention headlines become a two-way risk",
+            "likelihood": "less likely"
+          },
+          {
+            "if_outcome": "No change at 3.75-4.00%",
+            "then_currency": "Would likely weigh heavily on the dollar, with EUR/USD scope back toward the upper half of the 20-day range",
+            "likelihood": "less likely"
+          }
+        ]
+      },
+      {
+        "event_id": "USD|FOMC Economic Projections|2026-12-09T14:00",
+        "event": "FOMC Summary of Economic Projections and dot plot, December 2026",
+        "currency": "USD",
+        "consensus": "No published numeric consensus. Benchmark: end-2026 median confirmed at 4.125% and the end-2027 median nudged up one step from September's 4.125% to ~4.375%, with 2026 core PCE kept near 3.5-3.7%. Read 'above consensus' as a 2027 median at or above 4.625% (two or more further hikes), 'below consensus' as the 2027 median left unchanged at 4.125%.",
+        "evidence": [
+          {
+            "fact": "September SEP had medians of 4.1% for both end-2026 and end-2027 \u2014 i.e. one more hike in 2026 and a flat 2027 \u2014 with 16 of 18 participants above 3.75-4.00% for end-2026.",
+            "points": "neutral",
+            "weight": "high"
+          },
+          {
+            "fact": "Wells Fargo expects the 2027 median to rise to 4.375% and explicitly frames anything above that as a hawkish signal; ABN AMRO expects December to be the last hike of the cycle.",
+            "points": "neutral",
+            "weight": "medium"
+          },
+          {
+            "fact": "Reuters poll: 52 of 93 economists see another hike after December and 44 of 55 see upside risk to the terminal rate, consistent with the median dot shifting up a notch but not more.",
+            "points": "neutral",
+            "weight": "medium"
+          },
+          {
+            "fact": "Core CPI has run at roughly a 3.7% annualised pace over the three months to October and core PCE y/y is ~3.3%, which argues for higher inflation projections and a higher rate path.",
+            "points": "above consensus",
+            "weight": "medium"
+          },
+          {
+            "fact": "November payrolls -6,000 with large back revisions gives the doves a reason to resist pencilling in more than one 2027 hike, and the unemployment median may be nudged rather than the rate path.",
+            "points": "below consensus",
+            "weight": "medium"
+          }
+        ],
+        "lean": "in line",
+        "lean_rationale": "The modal outcome is the 2027 median moving up one 25bp step to ~4.375% \u2014 hawkish versus September, but short of the market-implied path. Evidence on either side of that benchmark (hot three-month core run versus a negative payroll print and heavy revisions) is roughly balanced, so I would not press a lean against it.",
+        "confidence": "medium",
+        "confidence_reason": "The September dots and the distribution of named forecasts give a clear anchor, but individual dots are unpredictable and the committee's reaction to one weak payroll month is unobservable.",
+        "whats_priced": "This is the crux. OIS discounts roughly three more hikes by mid-2027 (~79bp net over twelve months), while even a one-notch upgrade leaves the 2027 median at 4.375% \u2014 well below that. The forwards are therefore priced for a dot plot more hawkish than most sell-side houses expect. The hurdle for a hawkish SEP surprise is high: the 2027 median would need to reach ~4.625% to validate current pricing.",
+        "asymmetry": "Skewed against the dollar. An in-line 4.375% median is already a 'dots below market' outcome and could trigger partial unwind of a stretched long-dollar position (DXY RSI14 65.5 at 21-month highs). An unchanged 4.125% 2027 median would be the clearly dovish tail and probably the single biggest downside risk to the dollar this week; a 4.625%+ median is the lower-probability but under-priced hawkish tail.",
+        "reactions": [
+          {
+            "if_outcome": "2027 median up one step to ~4.375%, 2026 confirmed at 4.125%",
+            "then_currency": "Mildly dollar-negative versus forwards; EUR/USD could retest the middle of the 1.0801-1.1214 20-day range, though a hawkish Warsh presser 30 minutes later could offset it",
+            "likelihood": "more likely"
+          },
+          {
+            "if_outcome": "2027 median unchanged at 4.125% (flat path after December)",
+            "then_currency": "Would likely weigh on the dollar, with EUR/USD scope above 1.10 and USD/JPY back toward the 158.18 end of its 20-day range",
+            "likelihood": "possible"
+          },
+          {
+            "if_outcome": "2027 median at 4.625% or higher, validating market pricing",
+            "then_currency": "Would likely support the dollar, with EUR/USD pressured toward the 1.0801 20-day low",
             "likelihood": "possible"
           }
         ]
       },
       {
-        "event_id": "JPY|BOJ Gov Ueda Speaks|2026-10-06T02:35",
-        "event": "BoJ Governor Kazuo Ueda speaks (06:35 GMT / 15:35 JST, 6 Oct)",
-        "currency": "JPY",
-        "consensus": "No numeric consensus. Benchmark: a reiteration of gradual, data-dependent hikes with no commitment on the 30 Oct meeting. Read 'above consensus' as hawkish relative to that (keeping October live / explicitly endorsing that underlying inflation has reached 2%), 'below consensus' as dovish.",
+        "event_id": "USD|FOMC Statement|2026-12-09T14:00",
+        "event": "FOMC policy statement, December 2026",
+        "currency": "USD",
+        "consensus": "No numeric consensus. Benchmark: a 25bp hike announced with inflation still described as elevated, no explicit forward guidance on January, and a labour-market description acknowledging slower payroll growth. 'Above consensus' = hawkish relative to that (explicit tilt toward further firming, or a dissent in favour of 50bp); 'below consensus' = a softer labour-market characterisation or a dovish dissent.",
         "evidence": [
           {
-            "fact": "Japan Times reported on 5 Oct, citing sources, that the BoJ is considering concluding that underlying inflation has reached around 2% \u2014 a judgement that would logically accompany the 30 Oct Outlook Report and further hikes.",
-            "points": "above consensus",
-            "weight": "high"
-          },
-          {
-            "fact": "Tokyo CPI rose 2.7% in September, the fastest since late 2025 and the first break above 2% since December 2025, as subsidies lapsed (Japan Times, 2 Oct).",
+            "fact": "ABN AMRO (2 Dec): every participant who spoke after the October meeting leaned hawkish; the December debate is about size and signalling, not direction, and a hawkish dissent is plausible if the Committee does not signal more.",
             "points": "above consensus",
             "weight": "medium"
           },
           {
-            "fact": "At the September MPM the board hiked to 1.25% (7-2) only three months after the June move, and Ueda framed it as a new phase focused on preventing an overshoot rather than coaxing inflation up.",
+            "fact": "Waller has argued for 50bp, or 25bp with a signal that January follows \u2014 the most likely source of a formal dissent.",
             "points": "above consensus",
             "weight": "medium"
           },
           {
-            "fact": "The 1 Oct Summary of Opinions disappointed October-hike expectations; Japanese rate markets scaled back tightening pricing and USD/JPY rose to 158.44, with MUFG and Citi both pointing to December (MUFG/FXStreet, 1 Oct).",
+            "fact": "Chair Warsh has consistently declined to offer forward guidance, which argues against the statement acquiring a directional tilt it has not carried.",
+            "points": "neutral",
+            "weight": "medium"
+          },
+          {
+            "fact": "November payrolls -6,000 with 78,000 of downward revisions gives grounds to soften the employment paragraph even while hiking.",
             "points": "below consensus",
             "weight": "medium"
           },
           {
-            "fact": "The yen is weak at 157.67 after official intervention episodes earlier in 2026 and a July rate check, which raises the political incentive for firm language; ex-BoJ official Momma puts October hike odds at only 20-30% (Japan Times, 28 Sep).",
-            "points": "above consensus",
-            "weight": "low"
-          }
-        ],
-        "lean": "above consensus",
-        "lean_rationale": "The flow of official and semi-official signalling in the last week \u2014 Tokyo CPI at 2.7%, the sources story on declaring underlying inflation at 2%, and the September hike framed as overshoot prevention \u2014 tilts the risk toward Ueda sounding firmer than the post-Summary-of-Opinions market read, even if he stops short of pre-committing to 30 October.",
-        "confidence": "low",
-        "confidence_reason": "The venue and text are unconfirmed, Ueda habitually avoids pre-commitment, and the most recent official communication (Summary of Opinions) cut the other way.",
-        "whats_priced": "Markets have largely taken 30 October off the table and moved the hike to December after the Summary of Opinions; USD/JPY at 157.67 sits just under the 200-day at 158.46 and below the 20d high of 158.85, with carry still heavily in the dollar's favour against a 1.25% policy rate.",
-        "asymmetry": "Lopsided toward yen strength. Because an October move is mostly priced out, hawkish signalling (keeping October live, blessing the 'underlying inflation at 2%' conclusion) has far more room to move JPY than dovish repetition, which is the base case already in the price. Upside in USD/JPY is additionally capped by the 158.46/158.85 zone and by intervention risk after this year's episodes; the 1SD day is \u00b10.57%, so a repricing of 30 October would be a multi-sigma event.",
-        "reactions": [
-          {
-            "if_outcome": "Ueda explicitly says underlying inflation is at or around 2%, or declines to rule out an October move",
-            "then_currency": "would likely support the yen, with USD/JPY pressured back from the 158.46 200-day toward the lower half of the 153.27-158.85 range",
-            "likelihood": "possible"
-          },
-          {
-            "if_outcome": "Standard gradualist language, data-dependence, no October signal",
-            "then_currency": "likely leaves USD/JPY driven by US yields, with the 200-day at 158.46 the immediate reference",
-            "likelihood": "more likely"
-          },
-          {
-            "if_outcome": "Emphasis on downside risks from energy costs, overseas growth or the need to see wage data before moving again",
-            "then_currency": "would likely weigh on the yen, though gains above 158.85 would run into intervention risk",
-            "likelihood": "possible"
-          }
-        ]
-      },
-      {
-        "event_id": "USD|FOMC Meeting Minutes|2026-10-07T14:00",
-        "event": "FOMC minutes of the 15-16 September 2026 meeting (14:00 ET / 18:00 GMT, 7 Oct)",
-        "currency": "USD",
-        "consensus": "No numeric consensus. Benchmark: minutes consistent with a unanimous 25bp hike to 3.75-4.00%, broad concern about inflation at 3% core PCE and a strong majority seeing one more 2026 hike. 'Above consensus' = more hawkish than that (urgency about back-to-back moves, de-anchoring worries); 'below consensus' = more conditional/patient than the SEP implied.",
-        "evidence": [
-          {
-            "fact": "The September decision was unanimous (12-0) with the median dot showing one further 2026 hike, and Warsh's press conference stressed inflation is too high while offering limited forward guidance (Federal Reserve transcript, 16 Sep; KPMG; Chase).",
-            "points": "neutral",
-            "weight": "high"
-          },
-          {
-            "fact": "The minutes pre-date the two prints that caused last week's dovish repricing: August core PCE at 0.2% m/m and 3.0% y/y (below the 0.3%/3.3% expected, 30 Sep) and September payrolls at +29K with unemployment up to 4.2% (BLS, 2 Oct).",
-            "points": "neutral",
-            "weight": "high"
-          },
-          {
-            "fact": "Since the meeting, Williams and Jefferson have made an unusually clear case against a back-to-back October hike (Reuters, 1 Oct), while Barr leaned hawkish on 23 Sep \u2014 the committee is visibly split, so the minutes can plausibly furnish quotes for either side.",
-            "points": "neutral",
-            "weight": "medium"
-          },
-          {
-            "fact": "Inflation-related sub-indices remain hot (ISM manufacturing prices 77.9 in September, near the March war peak of 78.3; ISM services prices 72.6 in August), so a section on inflation-expectation risks would read hawkish against ~17-20% October pricing.",
-            "points": "above consensus",
-            "weight": "low"
-          },
-          {
-            "fact": "Warsh has run shorter, lower-guidance communications since taking the chair, which argues for minutes with less exploitable detail than usual.",
+            "fact": "Earlier 2026 statements have already shown willingness to use hawkish language shifts and to carry two dissents, so neither a tilt nor a dissent would be out of character.",
             "points": "neutral",
             "weight": "low"
           }
         ],
         "lean": "no clear lean",
-        "lean_rationale": "The hawkish skeleton \u2014 unanimous hike, one more dot, inflation too high \u2014 is already public from the statement, SEP and press conference, and the incremental content (how many wanted to pause, how the labour-market downside was discussed) is genuinely two-sided. The minutes are also stale relative to the soft core PCE and payrolls that drove last week's repricing.",
+        "lean_rationale": "The hawkish channel (a Waller-type dissent or firmer inflation language) and the dovish channel (a downgraded employment description after a negative payroll print) are both live and roughly balanced. With a chair who avoids guidance, the base case is a statement that moves little and leaves the signalling to the dots and the presser.",
         "confidence": "low",
-        "confidence_reason": "No directional evidence separates from the already-published September communications, and the market's framework has moved on from that meeting.",
-        "whats_priced": "October is priced close to a hold (Kalshi 84% hold / 17% hike; futures trackers 77-82% hold), with a 2026 hike still around 70% via December. The dollar nonetheless sits at 2026 highs (DXY 102.08), so the price action is being driven more by oil, euro weakness and US growth outperformance than by near-term Fed pricing.",
-        "asymmetry": "The hawkish side is the less-priced one. With only ~17-20% in for October, language showing that many participants judged further tightening likely to be needed soon, or that they were worried about inflation expectations de-anchoring, would be the bigger mover. Dovish detail largely restates what Williams and Jefferson said last week and should be close to a non-event \u2014 though it could help an overbought dollar correct, with EUR/USD RSI at 20.9 and DXY RSI at 74.6 leaving the pain trade on the dollar-negative side.",
+        "confidence_reason": "Statement wording is inherently hard to forecast, no numeric benchmark exists, and the two plausible deviations point in opposite directions.",
+        "whats_priced": "Markets are positioned for continuity of a hawkish Fed: ~65% odds of a January hike on Kalshi, ~60% in SOFR-implied pricing. A hawkish dissent would partly confirm that and add little; an explicitly softer labour-market paragraph would cut against it.",
+        "asymmetry": "Modestly skewed to the dollar's downside, because the hawkish path is already discounted while a softened employment description is not. A 50bp dissent would be noticed but is largely anticipated by commentary.",
         "reactions": [
           {
-            "if_outcome": "Minutes show a broad majority leaning toward another hike 'soon' and prominent concern about inflation expectations",
-            "then_currency": "would likely support the dollar via firmer December pricing, keeping EUR/USD pinned near the 1.1225 range low",
+            "if_outcome": "Statement broadly unchanged, 25bp, no January signal",
+            "then_currency": "Limited standalone dollar impact; the SEP released simultaneously likely dominates",
+            "likelihood": "more likely"
+          },
+          {
+            "if_outcome": "One or more dissents favouring 50bp, or language tilting toward further firming",
+            "then_currency": "Would likely support the dollar at the margin, with EUR/USD pressured back toward the 1.0801 20-day low",
             "likelihood": "possible"
           },
           {
-            "if_outcome": "Minutes read as a cautious, conditional hike with visible discussion of labour-market downside",
-            "then_currency": "would likely weigh modestly on the dollar, with scope for a stretched DXY to unwind from the top of its 98.61-102.08 range",
-            "likelihood": "possible"
-          },
-          {
-            "if_outcome": "Short, low-detail minutes consistent with Warsh's pared-back communications",
-            "then_currency": "likely a muted FX reaction well inside the \u00b10.27% 1SD day for EUR/USD",
-            "likelihood": "more likely"
-          }
-        ]
-      },
-      {
-        "event_id": "USD|Unemployment Claims|2026-10-08T08:30",
-        "event": "US initial jobless claims, week ending 3 October 2026 (DoL, 08:30 ET / 12:30 GMT, 8 Oct)",
-        "currency": "USD",
-        "consensus": "200K (previous 197K)",
-        "evidence": [
-          {
-            "fact": "Claims have been below 200K for three consecutive weeks (196K, 198K, 197K), with the four-week average down to 200K and continuing claims at 1.701m, the lowest since March 2023 (DoL/FRED, 1 Oct).",
-            "points": "below consensus",
-            "weight": "medium"
-          },
-          {
-            "fact": "Consensus has over-forecast claims repeatedly in recent weeks: 208K expected vs 196K actual, 201K vs 198K, 200K vs 197K.",
-            "points": "below consensus",
-            "weight": "medium"
-          },
-          {
-            "fact": "The September employment report showed weakness via hiring, not firing (+29K payrolls but no layoff surge; the unemployment rate rose to 4.2% mainly on labour-force entry per CNBC/BLS) \u2014 consistent with claims staying historically low.",
-            "points": "below consensus",
-            "weight": "medium"
-          },
-          {
-            "fact": "After a 'lowest since July' print, weekly mean reversion plus early-October seasonal-factor noise argue for a bounce back toward the 200K area.",
-            "points": "neutral",
-            "weight": "medium"
-          },
-          {
-            "fact": "The gap between consensus and recent actuals is only 2-4K, well inside normal weekly noise.",
-            "points": "neutral",
-            "weight": "high"
-          }
-        ],
-        "lean": "below consensus",
-        "lean_rationale": "The run rate (196-198K for three weeks), a four-week average at 200K and a consistent pattern of consensus sitting above the actual tilt the odds slightly toward another sub-200K print, but the margin involved is a few thousand claims \u2014 statistically trivial.",
-        "confidence": "low",
-        "confidence_reason": "The implied edge is smaller than the series' weekly standard error, and seasonal factors around the start of October add noise.",
-        "whats_priced": "Claims near 57-year lows are the market's main evidence that the labour market is cooling through hiring rather than layoffs \u2014 the benign interpretation that underpins the 'Fed can wait, not cut' setup and a 2026-high dollar. A print in the 190-210K band is effectively already in the price.",
-        "asymmetry": "Clearly skewed. Another sub-200K print confirms the consensus story and should barely register. A jump above roughly 210-215K would land on a market freshly sensitised by Friday's +29K payrolls and 4.2% unemployment rate, and would be the bigger move by some distance, because almost nothing of that scenario is discounted.",
-        "reactions": [
-          {
-            "if_outcome": "Claims below ~195K with continuing claims falling again",
-            "then_currency": "would mildly support the dollar, but likely inside the \u00b10.27% 1SD day for EUR/USD",
-            "likelihood": "more likely"
-          },
-          {
-            "if_outcome": "Claims in the 198-205K range",
-            "then_currency": "likely negligible FX impact",
-            "likelihood": "more likely"
-          },
-          {
-            "if_outcome": "Claims above ~212K, or a clear jump in continuing claims off the 1.70m low",
-            "then_currency": "would likely weigh on the dollar by reviving labour-market concerns and trimming December hike odds, with EUR/USD scope to rebound off 1.1225",
+            "if_outcome": "Employment paragraph materially softened to acknowledge payroll weakness",
+            "then_currency": "Would likely weigh on the dollar, with GBP/USD scope to recover off the 1.2949 20-day low",
             "likelihood": "possible"
           }
         ]
       },
       {
-        "event_id": "USD|Prelim UoM Consumer Sentiment|2026-10-09T10:00",
-        "event": "University of Michigan preliminary consumer sentiment, October 2026 (10:00 ET / 14:00 GMT, 9 Oct)",
+        "event_id": "USD|FOMC Press Conference|2026-12-09T14:30",
+        "event": "Chair Kevin Warsh press conference, 9 December 2026 (14:30 ET / 19:30 GMT)",
         "currency": "USD",
-        "consensus": "47.6 (previous 47.8 preliminary; September final was 48.1)",
+        "consensus": "No numeric consensus. Benchmark: Warsh reiterates that inflation above target for close to six years is unacceptable and that the Fed will deliver price stability, while declining to pre-commit on January. 'Above consensus' = explicitly validating a January hike or hinting the path is not finished; 'below consensus' = flagging that policy is near sufficiently restrictive or emphasising labour-market deterioration.",
         "evidence": [
           {
-            "fact": "Pump prices have turned down from a record: AAA's national average fell nearly 7 cents in the week to 1 Oct to $4.41 and was $4.37 on 4 Oct, after a record September monthly average of $4.33; crude is ~$90, about 3% lower over the past month.",
+            "fact": "Warsh's established record \u2014 Jackson Hole 'more concerning' on prices, 'inflation is a choice', and October's 'it's our responsibility to get inflation down' \u2014 points to hawkish rhetoric being maintained.",
             "points": "above consensus",
             "weight": "medium"
           },
           {
-            "fact": "The September employment report (+29K payrolls, unemployment up to 4.2%) landed on 2 October, inside the early-October survey window, and headline coverage was uniformly negative.",
+            "fact": "He has repeatedly refused to give forward guidance, so explicit validation of a January hike would break his pattern (Chase/J.P. Morgan Wealth Management preview, 2 Dec).",
             "points": "below consensus",
             "weight": "medium"
           },
           {
-            "fact": "The series has badly undershot consensus recently: September preliminary came in at 47.8 against 51.0 expected, a four-month low, with expectations down 10.1% to 46.3 (UoM/Trading Economics).",
+            "fact": "The November payroll decline and 78,000 of downward revisions guarantee questions on labour-market risk; any acknowledgement would read dovish against current pricing.",
             "points": "below consensus",
             "weight": "medium"
           },
           {
-            "fact": "Sentiment is already near historic lows (48.1 final September, 12.7% below a year earlier), which mechanically limits further downside and has historically produced small bounces when gasoline falls.",
-            "points": "above consensus",
-            "weight": "low"
-          },
-          {
-            "fact": "UoM cited rekindled trade disputes alongside high prices as the September drag; those have not visibly resolved.",
-            "points": "below consensus",
-            "weight": "low"
+            "fact": "Commentary into the meeting (Longbridge, 6 Dec; Reuters FX wrap, 7 Dec) is explicit that the dollar rally now needs hawkish validation from Warsh to extend.",
+            "points": "neutral",
+            "weight": "medium"
           }
         ],
         "lean": "no clear lean",
-        "lean_rationale": "Two medium-weight signals point in opposite directions: falling pump prices, which is the single most reliable driver of this series, against a weak jobs report inside the survey window plus a demonstrated recent tendency to undershoot forecasts. Neither dominates.",
+        "lean_rationale": "Tone and substance point in different directions: the rhetoric is likely to stay tough on inflation, but a chair who refuses to pre-commit is structurally unlikely to deliver the explicit January endorsement the curve is leaning on. That makes the presser more likely to under-deliver versus pricing than to over-deliver, but not with enough confidence to call it a lean.",
         "confidence": "low",
-        "confidence_reason": "Offsetting drivers of similar weight, and a series that has swung 3-4 points against consensus in each of the last two months.",
-        "whats_priced": "Very little. The market has stopped trading the sentiment headline per se \u2014 it is already at crisis-era levels and the dollar is at 2026 highs regardless. What is priced is the narrative that the US consumer is squeezed but the Fed is still inflation-focused.",
-        "asymmetry": "The larger move sits with a sharply weaker print (say below 46) that would stack onto the payrolls miss and make the consumer-weakness story harder to ignore ahead of the 28 October meeting \u2014 a dollar-negative tail. A modest beat, which the gasoline decline makes plausible, is unlikely to generate more than noise. In both cases the inflation-expectations component released alongside is likely to dominate the FX reaction.",
+        "confidence_reason": "Unscripted Q&A with no numeric benchmark, and a chair whose communication style has deliberately reduced predictability.",
+        "whats_priced": "A hawkish continuation is the base case in the price: ~60-65% odds on a January hike and ~3 hikes by mid-2027, with DXY at a 21-month high. The bar for a hawkish surprise is correspondingly high.",
+        "asymmetry": "The larger move sits on the dovish side. Hawkish boilerplate is already discounted; any hint that the Committee is close to done, or real weight placed on the labour market, lands into stretched long-dollar positioning (DXY RSI14 65.5) and could produce a bigger move than equivalent hawkishness.",
         "reactions": [
           {
-            "if_outcome": "Headline above ~49 alongside stable or lower inflation expectations",
-            "then_currency": "would likely offer mild dollar support, though within the \u00b10.27% 1SD day",
-            "likelihood": "possible"
-          },
-          {
-            "if_outcome": "Headline close to 47-48",
-            "then_currency": "likely a non-event for FX, with the inflation-expectations line driving any move",
+            "if_outcome": "Warsh repeats the price-stability message but declines to guide on January",
+            "then_currency": "Mixed to mildly softer dollar as hawkish hopes go unmet; EUR/USD likely stays within the 1.0801-1.1214 range",
             "likelihood": "more likely"
           },
           {
-            "if_outcome": "Headline below ~46 with the expectations index making new lows",
-            "then_currency": "would likely weigh on the dollar, giving an overbought DXY (RSI 74.6) a reason to correct from the top of its 98.61-102.08 range",
+            "if_outcome": "Warsh explicitly keeps January live or says more tightening is likely needed",
+            "then_currency": "Would likely support the dollar, with EUR/USD pressured toward 1.0801 and USD/JPY toward the 161.36 20-day high, raising Japanese intervention-headline risk",
+            "likelihood": "possible"
+          },
+          {
+            "if_outcome": "Warsh signals policy is at or near sufficiently restrictive, or stresses labour-market downside",
+            "then_currency": "Would likely weigh on the dollar, with the sharpest reaction plausibly in USD/JPY given the 17-18 December BoJ hike is near fully priced",
             "likelihood": "possible"
           }
         ]
       },
       {
-        "event_id": "USD|Prelim UoM Inflation Expectations|2026-10-09T10:00",
-        "event": "University of Michigan preliminary year-ahead inflation expectations, October 2026 (10:00 ET / 14:00 GMT, 9 Oct)",
+        "event_id": "USD|Core CPI m/m|2026-12-10T08:30",
+        "event": "US core CPI m/m, November 2026 (BLS, 08:30 ET / 13:30 GMT, 10 Dec)",
         "currency": "USD",
-        "consensus": "No published consensus; benchmark is unchanged at the previous 4.6% (September, the highest since June and up from 3.4% before the Iran conflict)",
+        "consensus": "0.2% (previous 0.3%)",
         "evidence": [
           {
-            "fact": "Year-ahead expectations in this survey track pump prices closely, and AAA's national average has fallen from a record September monthly average of $4.33 to $4.41 on 1 Oct (-7c w/w) and $4.37 on 4 Oct, with crude around $90 and down ~3% on the month.",
-            "points": "below consensus",
-            "weight": "medium"
+            "fact": "Core CPI has printed 0.3% m/m for three consecutive months (August, September, October) and beat a 0.2% consensus in both September and October.",
+            "points": "above consensus",
+            "weight": "high"
           },
           {
-            "fact": "August core PCE surprised lower at 0.2% m/m and 3.0% y/y (vs 0.3%/3.3% expected, BEA 30 Sep), and core CPI slowed to 2.4% y/y in August from 2.5%.",
-            "points": "below consensus",
-            "weight": "low"
-          },
-          {
-            "fact": "Business-survey price pressures remain intense \u2014 ISM manufacturing prices 77.9 in September (near the March war peak) and ISM services prices 72.6 in August \u2014 and UoM respondents cited rekindled trade disputes in September.",
+            "fact": "Continuum Economics (preview, ~20 Nov) expects a fourth straight 0.3%, at 0.28% before rounding, with CPI ex food, energy and shelter at 0.29% and shelter at 0.26%.",
             "points": "above consensus",
             "weight": "medium"
           },
           {
-            "fact": "Gasoline is still near record levels in absolute terms, and consumers anchor on levels as well as changes; the September jump to 4.6% came with explicit references to fuel costs.",
+            "fact": "GlobalMacroLens nowcast puts core at 0.25% m/m; the Cleveland Fed nowcast (27 Nov) is 0.21% \u2014 the average of available nowcasts sits close to the 0.25% rounding boundary.",
+            "points": "neutral",
+            "weight": "medium"
+          },
+          {
+            "fact": "ISM services prices paid fell 4.5pts to 68.5 in November, the first sub-70 reading in five months, but still very elevated with 17 industries paying higher prices.",
+            "points": "neutral",
+            "weight": "medium"
+          },
+          {
+            "fact": "Manheim used vehicle index rose 0.1% in November to 207.0 (Cox Automotive, 7 Dec), versus a long-term average November decline of 0.6% \u2014 firmer than seasonal norms for used-car CPI with the usual lag.",
             "points": "above consensus",
             "weight": "low"
           },
           {
-            "fact": "The series is highly volatile this year (3.8% in March to 4.7%, back down, then 4.6% in September), so 0.2-0.3pt swings in either direction are routine.",
+            "fact": "Tariff-refund-driven price cuts at large retailers have been flagged as a drag on core goods into the November report.",
+            "points": "below consensus",
+            "weight": "low"
+          },
+          {
+            "fact": "Collection disruption around the 2025 shutdown has left elevated imputation in parts of the basket, widening the error band on any single month.",
+            "points": "neutral",
+            "weight": "low"
+          }
+        ],
+        "lean": "above consensus",
+        "lean_rationale": "Three consecutive 0.3% prints, two consecutive upside surprises against the same 0.2% consensus, a named preview at 0.28% and nowcasts clustered at 0.21-0.25% put the unrounded distribution centred just under the 0.25% rounding line with a fat right tail. More likely than not the print rounds to 0.3% again, though it is close to a coin flip on rounding alone.",
+        "confidence": "medium",
+        "confidence_reason": "Several independent signals point the same way, but the gap between 0.2% and 0.3% is only a few basis points of unrounded data and the Cleveland Fed nowcast sits on the other side of the line.",
+        "whats_priced": "The hawkish path is largely discounted into rates, but the CPI itself is not fully priced as a hot print: the dollar is at 21-month highs on Fed expectations, and the 10 December release lands the day after the Fed, so it will be read as a verdict on whether the January hike (~60-65% priced) gets locked in. For calibration, the 0.1pp core beat on 10 November lifted DXY ~0.6-0.7% \u2014 roughly two 1SD days \u2014 and 2-year yields ~20bp.",
+        "asymmetry": "Two-sided but tilted hawkish. A 0.3% would be the fourth in a row and would most likely push January pricing toward fully discounted, supporting the dollar even from a stretched level. A 0.1% or a soft 0.2% would arrive into crowded long-dollar positioning after a weak payroll print and could produce an outsized unwind \u2014 the single clearest downside catalyst for the dollar this week.",
+        "reactions": [
+          {
+            "if_outcome": "Core CPI +0.3% m/m or higher",
+            "then_currency": "Would likely support the dollar, with EUR/USD pressured toward the 1.0801 20-day low and GBP/USD toward 1.2949; USD/JPY upside likely more constrained by intervention risk above 160",
+            "likelihood": "more likely"
+          },
+          {
+            "if_outcome": "Core CPI +0.2% m/m in line",
+            "then_currency": "Likely limited net dollar impact, with the market defaulting back to the January pricing set by the FOMC the previous day",
+            "likelihood": "possible"
+          },
+          {
+            "if_outcome": "Core CPI +0.1% m/m or lower",
+            "then_currency": "Would likely weigh on the dollar materially given stretched positioning; EUR/USD scope back toward the upper half of the 1.0801-1.1214 range",
+            "likelihood": "less likely"
+          }
+        ]
+      },
+      {
+        "event_id": "USD|Core CPI y/y|2026-12-10T08:30",
+        "event": "US core CPI y/y, November 2026 (BLS, 08:30 ET / 13:30 GMT, 10 Dec)",
+        "currency": "USD",
+        "consensus": "2.9% (previous 2.6% \u2014 September's reading; BLS published no 12-month rate for October because October 2025 prices were never collected)",
+        "evidence": [
+          {
+            "fact": "Base effect is unusually favourable to a higher y/y: core CPI rose just 0.2% in total over the two months to November 2025, and the November 2025 core y/y of 2.6% was the lowest since April 2021 (BLS, 18 Dec 2025).",
+            "points": "above consensus",
+            "weight": "high"
+          },
+          {
+            "fact": "Simple arithmetic from September's 2.6% plus October's 0.3% and a ~0.25% November against that soft two-month base lands near 2.95-3.0%, i.e. at or above the top of the 2.9% rounding bucket.",
+            "points": "above consensus",
+            "weight": "medium"
+          },
+          {
+            "fact": "Continuum Economics forecasts a core y/y of 3.0%, which would be the highest since September 2025.",
+            "points": "above consensus",
+            "weight": "medium"
+          },
+          {
+            "fact": "Cleveland Fed nowcast (27 Nov) puts core y/y at 2.87%, just inside the consensus rounding bucket; GlobalMacroLens also has 2.9%.",
+            "points": "neutral",
+            "weight": "medium"
+          },
+          {
+            "fact": "The November 2025 base month itself was collected from 14 November 2025 with elevated imputation and holiday discounting, so the comparison carries more measurement noise than usual in both directions.",
             "points": "neutral",
             "weight": "medium"
           }
         ],
-        "lean": "below consensus",
-        "lean_rationale": "The main mechanical driver \u2014 pump prices \u2014 turned down inside the survey window for the first time since the summer, which more often than not produces at least a tick lower in the one-year series. Working the other way are still-record price levels, hot ISM price indices and renewed trade friction, so the expected move is small and could easily be swamped by the series' own volatility.",
+        "lean": "above consensus",
+        "lean_rationale": "Base effects do most of the work here: the year-ago two-month core increase of only 0.2% mechanically lifts the November 2026 annual rate, and the central arithmetic lands fractionally above the 2.9% bucket. Offsetting that, the Cleveland Fed nowcast at 2.87% sits just inside consensus, so the lean is about rounding rather than a large miss.",
         "confidence": "low",
-        "confidence_reason": "The implied edge is roughly 0.1-0.2pt against a series that routinely moves 0.3pt on noise, and the level-versus-change tension in consumer perceptions is unresolved.",
-        "whats_priced": "This is the de-anchoring metric Chair Warsh has pointed to, and with October a near-hold and December roughly 70% priced for a hike, the market is implicitly assuming expectations stay elevated but do not accelerate. A stable 4.5-4.7% is fully in the price.",
-        "asymmetry": "The hawkish tail is the more powerful one. A move to 4.8% or above would be read as evidence of de-anchoring, re-arming the December hike case and potentially putting October back in play \u2014 the single largest dollar-positive surprise on this week's calendar. A fall toward 4.3-4.4% mainly confirms the dovish repricing that already happened last week, so its dollar-negative impact should be smaller.",
+        "confidence_reason": "The call hinges on a few hundredths of a percentage point around a rounding boundary, with an unusually noisy year-ago base created by the 2025 collection gap.",
+        "whats_priced": "Markets are already treating the inflation problem as persistent \u2014 core PCE ~3.3% y/y, core CPI running ~3.7% annualised over three months, and three further hikes priced by mid-2027. A 2.9% is therefore largely in the price; it is the 3.0% handle, the highest since September 2025, that carries headline and narrative value for January pricing.",
+        "asymmetry": "The hawkish tail is the bigger mover: a 3.0% print restores a '3-handle' on core and would be read alongside the m/m as locking in January, while 2.9% is simply confirmation. A 2.8% would be the genuine surprise and, into stretched long-dollar positioning, probably the larger percentage move of the two tails despite lower probability.",
         "reactions": [
           {
-            "if_outcome": "Year-ahead expectations at 4.8% or higher, especially with long-run expectations rising",
-            "then_currency": "would likely support the dollar via renewed December (and residual October) hike pricing, with EUR/USD pressed against the 1.1225 range low and USD/JPY toward the 158.46 200-day",
-            "likelihood": "possible"
-          },
-          {
-            "if_outcome": "Expectations roughly unchanged at 4.5-4.7%",
-            "then_currency": "likely a limited FX reaction, leaving the dollar driven by oil and the Fed-speak calendar",
+            "if_outcome": "Core CPI y/y 3.0% or above, especially alongside a 0.3% m/m",
+            "then_currency": "Would likely support the dollar, with EUR/USD pressured toward the 1.0801 20-day low and the 200-day far above at 1.1456 offering no near-term resistance",
             "likelihood": "more likely"
           },
           {
-            "if_outcome": "Expectations falling to 4.4% or below alongside a weak sentiment headline",
-            "then_currency": "would likely weigh on the dollar, with an overbought DXY vulnerable to a pullback from 102.08 toward the middle of its 20-day range",
+            "if_outcome": "Core CPI y/y 2.9% in line",
+            "then_currency": "Likely a muted dollar reaction, with the m/m detail and shelter/core-services split driving the move instead",
             "likelihood": "possible"
+          },
+          {
+            "if_outcome": "Core CPI y/y 2.8% or below",
+            "then_currency": "Would likely weigh on the dollar, with GBP/USD scope to lift off the 1.2949 20-day low and USD/JPY toward the 158.18 range floor ahead of the 17-18 December BoJ",
+            "likelihood": "less likely"
           }
         ]
       }
     ],
     "resolutions": [
       {
-        "event_id": "USD|Prelim GDP q/q|2026-08-26T08:30",
-        "actual": "1.5% q/q annualised (BEA second estimate, 26 Aug 2026; 1.48% unrounded, revised down 0.02pt from the advance estimate)",
-        "outcome": "unclear",
-        "note": "Printed exactly in line with the 1.5% consensus, so the 'below consensus' lean neither hit nor missed at the rounded headline \u2014 the unrounded 0.02pt downward revision is not a scoreable surprise. Worth recording that the direction later went the other way: BEA's third estimate on 30 Sep revised Q2 up sharply to 2.2%, with Q1 lifted to 2.5%."
-      },
-      {
-        "event_id": "USD|ISM Manufacturing PMI|2026-09-01T10:00",
-        "actual": "54.6 (ISM, 1 Sep 2026) vs 55.2 consensus, down from 55.6",
+        "event_id": "USD|ISM Services PMI|2026-10-05T10:00",
+        "actual": "54.9 (previous 55.4; consensus 55.1)",
         "outcome": "miss",
-        "note": "Our 'above consensus' lean at medium confidence was wrong \u2014 the index fell a full point and undershot consensus by 0.6. New orders fell to 53.7 from 56.7; prices stayed at 71.1. A clear scoring loss."
+        "note": "ISM reported the September Services PMI at 54.9 on 5 October, 0.2pt below consensus and down 0.5pt on the month. Business activity fell 5.2pts to 56.5 and new orders eased to 59.8; employment improved to 50.1 and prices paid rose to 74.0. The 'above consensus' lean was on the wrong side, though it was held at low confidence."
       },
       {
-        "event_id": "EUR|Core CPI Flash Estimate y/y|2026-09-01T05:00",
-        "actual": "2.4% y/y core (HICP ex energy, food, alcohol & tobacco), down from 2.5% (Eurostat flash, 1 Sep 2026)",
+        "event_id": "JPY|BOJ Gov Ueda Speaks|2026-10-06T02:35",
+        "actual": "Ueda told the National Securities Convention in Tokyo the BoJ intends to keep raising the policy rate in response to economic, price and financial developments, and described the economy as recovering moderately with some weaknesses; he made no commitment on the 30 October meeting.",
+        "outcome": "unclear",
+        "note": "This is essentially the benchmark itself \u2014 a reiteration of gradual, data-dependent hikes. Bloomberg's read was that he did little to challenge bets against a back-to-back October move, i.e. if anything marginally on the dovish side of the hawkish lean rather than above it. Scored in line."
+      },
+      {
+        "event_id": "USD|FOMC Meeting Minutes|2026-10-07T14:00",
+        "actual": "Minutes of the 15-16 September meeting showed all 12 voters backed the 25bp hike to 3.75-4.00% and all 19 participants supported the move; the market reaction was small, with DXY up ~0.4% to ~102.3 on the day.",
+        "outcome": "unclear",
+        "note": "The lean was explicitly 'no clear lean', so this resolves unclear by rule. The content landed close to the stated benchmark: unanimous hike, broad inflation concern, no urgency language about back-to-back moves."
+      },
+      {
+        "event_id": "USD|Unemployment Claims|2026-10-08T08:30",
+        "actual": "197K for the week ended 3 October (consensus 200K; prior revised to 199K)",
+        "outcome": "hit",
+        "note": "Initial claims fell 2,000 to 197,000, the lowest since July and a fourth straight week below 200K, 3K below the Reuters consensus. Continuing claims were slightly higher than expected at 1.716m, but the headline the call was made on landed below consensus as leaned."
+      },
+      {
+        "event_id": "USD|Prelim UoM Consumer Sentiment|2026-10-09T10:00",
+        "actual": "46.3 preliminary October (consensus 47.6)",
+        "outcome": "unclear",
+        "note": "The index fell 1.8pts to a five-month low at 46.3, well below consensus, with current conditions down 12.2% to 44.7. Because the lean was 'no clear lean', this scores unclear \u2014 but it is worth recording that the miss was large and the no-lean call cost information."
+      },
+      {
+        "event_id": "USD|Prelim UoM Inflation Expectations|2026-10-09T10:00",
+        "actual": "4.7% year-ahead, preliminary October (up from 4.6% in September); 5-year expectations 3.5% from 3.4%",
         "outcome": "miss",
-        "note": "Consensus was 2.5% and our lean was 'in line'; the flash came in a tenth below. Narrow, but it printed off consensus on the downside, so scoring it as a miss rather than unclear. Headline HICP meanwhile jumped to 3.3% on a 14.3% y/y energy rate."
-      },
-      {
-        "event_id": "USD|Non-Farm Employment Change|2026-09-04T08:30",
-        "actual": "+162K (BLS, 4 Sep 2026) vs +53-58K consensus",
-        "outcome": "unclear",
-        "note": "The 'no clear lean' call is unscoreable by construction. For the record the print was a very large upside surprise \u2014 roughly triple consensus \u2014 so the low-confidence agnostic stance cost us a strong signal, even if it was not a wrong call. Note the August figure was subsequently revised down in the 2 Oct report."
-      },
-      {
-        "event_id": "USD|Average Hourly Earnings m/m|2026-09-04T08:30",
-        "actual": "+0.3% m/m (BLS; confirmed in the Real Earnings release for August 2026, 11 Sep)",
-        "outcome": "hit",
-        "note": "Consensus 0.3%, lean 'in line', printed 0.3%. Scoring this as a hit because the lean explicitly called an in-line print; real average hourly earnings fell 0.1% m/m as CPI outpaced wages."
-      },
-      {
-        "event_id": "USD|Unemployment Rate|2026-09-04T08:30",
-        "actual": "4.1% (BLS household survey, 4 Sep 2026)",
-        "outcome": "hit",
-        "note": "Consensus 4.1%, lean 'in line', printed 4.1% unchanged. Same scoring convention as AHE: an explicit in-line call that printed in line. (It has since risen to 4.2% in the September report.)"
-      },
-      {
-        "event_id": "GBP|BOE Gov Bailey Speaks|2026-09-04T04:50",
-        "actual": "Keynote 'The institutional form of independent central banks: from history to contemporary challenges', LSE TRIUM Anniversary Conference, published 4 Sep 2026",
-        "outcome": "unclear",
-        "note": "The speech was exactly the structural, institutional benchmark described \u2014 central bank independence, accountability and legitimacy \u2014 with no near-term policy signal on the 17 September decision. The 'no clear lean' call was unscoreable but the characterisation of the event was correct."
+        "note": "Year-ahead expectations rose for a second month to the highest since May rather than easing, so the 'below consensus' lean against an unchanged 4.6% benchmark was on the wrong side. Held at low confidence."
       }
     ],
     "sources": [
       {
-        "title": "September 2026 ISM Manufacturing PMI Report (54.5%)",
-        "publisher": "Institute for Supply Management",
-        "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/september/"
-      },
-      {
-        "title": "US flash PMI signals fastest growth for over five years in September",
-        "publisher": "S&P Global Market Intelligence",
-        "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/09/us-flash-pmi-signals-fastest-growth-for-over-five-years-in-september"
-      },
-      {
-        "title": "Services PMI at 55.4%; August 2026 ISM Services PMI Report",
-        "publisher": "ISM via PR Newswire",
-        "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-4-august-2026-ism-services-pmi-report-302868046.html"
-      },
-      {
-        "title": "Employment Situation Summary \u2014 September 2026",
-        "publisher": "US Bureau of Labor Statistics",
+        "title": "Employment Situation Summary \u2014 November 2026",
+        "publisher": "U.S. Bureau of Labor Statistics",
         "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
       },
       {
-        "title": "Labor market faltered in September as jobs increased by just 29,000, unemployment rate rose to 4.2%",
+        "title": "Consumer Price Index News Release \u2014 October 2026 results",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/cpi.htm"
+      },
+      {
+        "title": "Consumer Price Index News Release \u2014 November 2025 (released 18 Dec 2025)",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/archives/cpi_12182025.htm"
+      },
+      {
+        "title": "November 2026 ISM Services PMI Report (Services PMI 55.8, Prices 68.5)",
+        "publisher": "Institute for Supply Management",
+        "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/"
+      },
+      {
+        "title": "Manheim Used Vehicle Value Index Edges Up 0.1% in November",
+        "publisher": "CollisionWeek / Cox Automotive",
+        "url": "https://collisionweek.com/2026/12/07/manheim-used-vehicle-value-index-edges-0-1-november/"
+      },
+      {
+        "title": "Preview: Due December 10 \u2014 U.S. November CPI, gasoline to slip but core rate to remain firm",
+        "publisher": "Continuum Economics",
+        "url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
+      },
+      {
+        "title": "Inflation Nowcast: November 2026 CPI (Cleveland Fed nowcast, 27 Nov)",
+        "publisher": "economyfacts.us / Federal Reserve Bank of Cleveland",
+        "url": "https://economyfacts.us/nowcast/inflation"
+      },
+      {
+        "title": "FOMC Preview \u2014 December's hike should be the last",
+        "publisher": "ABN AMRO",
+        "url": "https://www.abnamro.com/research/en/our-research/fomc-preview-decembers-hike-should-be-the-last"
+      },
+      {
+        "title": "Fed Decision 9 December 2026: Warsh press conference preview (Reuters poll 93/93, pricing table)",
+        "publisher": "Admiral Markets",
+        "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/warsh-press-conference-preview-december-9-2026"
+      },
+      {
+        "title": "Will the Fed 'shock people' at its December 2026 meeting?",
+        "publisher": "J.P. Morgan Wealth Management / Chase",
+        "url": "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting"
+      },
+      {
+        "title": "10-year Treasury yield slides after unexpected November decline in jobs (CME FedWatch pricing)",
         "publisher": "CNBC",
-        "url": "https://www.cnbc.com/2026/10/02/jobs-report-september-2026.html"
+        "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
       },
       {
-        "title": "Initial Claims (ICSA) \u2014 197,000 week ending 26 Sep 2026",
-        "publisher": "FRED / US Employment and Training Administration",
-        "url": "https://fred.stlouisfed.org/series/ICSA"
+        "title": "Dollar gives back some gains as traders look to the Fed",
+        "publisher": "Reuters via Kitco",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-07/dollar-gives-back-some-gains-traders-look-fed"
       },
       {
-        "title": "Initial Jobless Claims Remain Near 57-Year Lows; Continuing Claims a 3-Year Low",
-        "publisher": "TheStreet Pro",
-        "url": "https://pro.thestreet.com/market-commentary/initial-jobless-claims-remain-near-57-year-lows-continuing-claims-a-3-year-low"
+        "title": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
+        "publisher": "Reuters",
+        "url": "https://www.investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
       },
       {
-        "title": "Chairman Warsh's Press Conference, September 16, 2026 (transcript)",
-        "publisher": "Federal Reserve",
-        "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20260916.pdf"
+        "title": "Services PMI at 54.9%; September 2026 ISM Services PMI Report",
+        "publisher": "Institute for Supply Management via PR Newswire",
+        "url": "https://www.prnewswire.com/news-releases/services-pmi-at-54-9-september-2026-ism-services-pmi-report-302898421.html"
       },
       {
-        "title": "Fed policymakers lean against October rate hike",
-        "publisher": "Reuters via Yahoo Finance",
-        "url": "https://finance.yahoo.com/economy/policy/articles/fed-may-time-next-interest-173209828.html"
+        "title": "US Jobless Claims Eased Last Week to Lowest Level Since July",
+        "publisher": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-10-08/us-jobless-claims-eased-last-week-to-lowest-level-since-july"
       },
       {
-        "title": "Fed Rate Decision Odds: Oct. 28 FOMC Hike or Hold",
-        "publisher": "DeFiRate (Kalshi/Polymarket pricing)",
-        "url": "https://defirate.com/prediction-markets/fed-decision-odds/"
+        "title": "Consumer Sentiment Falls to Five Month Low (UoM preliminary October 2026)",
+        "publisher": "Advisor Perspectives",
+        "url": "https://www.advisorperspectives.com/dshort/updates/2026/10/09/consumer-sentiment-falls-again-in-october"
       },
       {
-        "title": "US Core PCE Prices Rise Less than Expected (August 2026)",
-        "publisher": "Trading Economics / BEA",
-        "url": "https://tradingeconomics.com/united-states/core-pce-price-index-mom/news/588257"
+        "title": "Ueda Does Little to Challenge Bets Against October BOJ Hike",
+        "publisher": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-10-06/ueda-does-little-to-challenge-bets-against-october-boj-hike"
       },
       {
-        "title": "BOJ to declare underlying inflation has reached 2%, sources say",
-        "publisher": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/business/2026/10/05/economy/bank-of-japan-underlying-inflation-rate/"
-      },
-      {
-        "title": "Tokyo inflation hits 2.7% in September as some subsidies come to an end",
-        "publisher": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/business/2026/10/02/economy/tokyo-inflation-september/"
-      },
-      {
-        "title": "Japanese Yen: USD/JPY rises as October BoJ hike bets fade \u2013 MUFG",
-        "publisher": "FXStreet",
-        "url": "https://www.fxstreet.com/news/japanese-yen-usd-jpy-rises-as-october-boj-hike-bets-fade-mufg-202610010926"
-      },
-      {
-        "title": "National Average Dips Following Record-Setting September",
-        "publisher": "AAA Gas Prices",
-        "url": "https://gasprices.aaa.com/national-average-dips-following-record-setting-september/"
-      },
-      {
-        "title": "U.S. consumer sentiment September 2026 (final 48.1; year-ahead inflation expectations 4.6%)",
-        "publisher": "Quartz / University of Michigan Surveys of Consumers",
-        "url": "https://qz.com/university-michigan-consumer-sentiment-september-2026-092526"
-      },
-      {
-        "title": "Euro area annual inflation up to 3.3% \u2014 flash estimate, August 2026",
-        "publisher": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01092026-ap"
-      },
-      {
-        "title": "The institutional form of independent central banks \u2014 speech by Andrew Bailey, 4 September 2026",
-        "publisher": "Bank of England",
-        "url": "https://www.bankofengland.co.uk/speech/2026/september/andrew-bailey-keynote-speech-at-lse-trium-anniversary-conference"
-      },
-      {
-        "title": "GDP (Second Estimate) and Corporate Profits, 2nd Quarter 2026",
-        "publisher": "US Bureau of Economic Analysis",
-        "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-2nd-quarter-2026"
-      },
-      {
-        "title": "Dollar Index breaks its June peak as the Euro sinks on dearer Crude Oil",
-        "publisher": "FXStreet",
-        "url": "https://www.fxstreet.com/news/dollar-index-breaks-its-june-peak-as-the-euro-sinks-on-dearer-crude-oil-202610011859"
+        "title": "September FOMC Minutes Back Hawkish Stance, But October Hopes Fade",
+        "publisher": "BabyPips",
+        "url": "https://www.babypips.com/news/headline-sept-fomc-minutes-support-hawkish-stance-2026-10-08"
       }
     ],
     "_usage": {
-      "input_tokens": 507753,
-      "output_tokens": 27636,
+      "input_tokens": 312195,
+      "output_tokens": 19657,
       "model": "claude-opus-5"
     }
   },
   "forecast_error": null,
   "record": {
-    "scored": 10,
-    "hits": 7,
-    "misses": 3,
-    "unclear": 8,
+    "scored": 13,
+    "hits": 8,
+    "misses": 5,
+    "unclear": 11,
     "pending": 6
   },
   "focus": null
